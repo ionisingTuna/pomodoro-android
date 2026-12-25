@@ -89,7 +89,8 @@ class MainActivity : Activity() {
                     v.setPadding(insets.systemWindowInsetLeft, insets.systemWindowInsetTop,
                         insets.systemWindowInsetRight, insets.systemWindowInsetBottom)
                 }
-                WindowInsets.CONSUMED
+                @Suppress("DEPRECATION")
+                if (Build.VERSION.SDK_INT >= 30) WindowInsets.CONSUMED else insets.consumeSystemWindowInsets()
             }
         }
         @Suppress("DEPRECATION")
