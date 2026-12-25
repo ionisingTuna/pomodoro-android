@@ -9,7 +9,7 @@ The timer uses a foreground service and a monotonic countdown while running with
 Open the repository in Android Studio or use JDK 17 and Android SDK 35:
 
 ```sh
-./gradlew testDebugUnitTest assembleDebug
+sh ./gradlew testDebugUnitTest assembleDebug
 ```
 
 The debug APK is at `build/outputs/apk/debug/`. Runs on Android 8.0 or later. The APK is debug-signed for testing, not a Play Store release.
